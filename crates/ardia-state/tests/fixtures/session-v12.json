@@ -821,6 +821,7 @@
   "adaptiveDarkModeSites": {},
   "autoGroupMeetingTabs": true,
   "autoHideTabs": false,
+  "revealSidebarInPageFullScreen": true,
   "autoPictureInPicture": true,
   "pipClosePausesVideo": false,
   "balancedTopApps": false,
